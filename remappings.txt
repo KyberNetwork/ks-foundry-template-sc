@@ -1,0 +1,4 @@
+@openzeppelin/contracts/=lib/ks-common-sc/lib/openzeppelin-contracts/contracts/
+forge-std/=lib/ks-common-sc/lib/forge-std/src/
+ks-common-sc/=lib/ks-common-sc/
+openzeppelin-contracts/=lib/ks-common-sc/lib/openzeppelin-contracts/
